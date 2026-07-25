@@ -1,7 +1,6 @@
-﻿/*
+/*
 * ----------------------------------------------------------------------------------------
-Author       : Tanvir Hossain
-Template Name: Wize - Creative Personal Portfolio
+Author       : Brady Benavides
 Version      : 1.0                                          
 * ----------------------------------------------------------------------------------------
 */
@@ -2424,6 +2423,60 @@ ul.extra-skills li i {
     font-size: 20px;
     margin-bottom: 0;
     margin-top: 10px;
+}
+
+/* CONTACT FORM MESSAGE STYLE (Web3Forms AJAX feedback) */
+#msgSubmit {
+    margin-top: 10px;
+    padding: 18px 20px;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 500;
+    display: none;
+    align-items: center;
+    gap: 12px;
+}
+
+#msgSubmit.show {
+    display: flex;
+}
+
+#msgSubmit .msg-icon {
+    flex: none;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+}
+
+#msgSubmit.success {
+    background: rgba(196, 240, 0, 0.08);
+    border: 1px dashed var(--border-color);
+    color: var(--main-color);
+}
+
+#msgSubmit.success .msg-icon {
+    background: var(--primary-color);
+    color: var(--black-color);
+}
+
+#msgSubmit.error {
+    background: rgba(255, 80, 80, 0.08);
+    border: 1px dashed rgba(255, 80, 80, 0.6);
+    color: var(--main-color);
+}
+
+#msgSubmit.error .msg-icon {
+    background: #ff5050;
+    color: #fff;
+}
+
+.theme-btn[disabled] {
+    opacity: 0.6;
+    cursor: not-allowed;
 }
 
 
